@@ -1,20 +1,22 @@
-# Jogos Vorazes — V0.1.0
+# Jogos Vorazes — V0.2.0
 
-Protótipo de interface de um fangame não oficial e sem afiliação com os detentores dos direitos da franquia.
+Fangame não oficial, sem monetização. Protótipo estático de registro de personagens e navegação.
 
-## Abrir
-Extraia o ZIP. Abra `index.html` em um navegador moderno ou publique os arquivos em um site estático. Todos os arquivos ficam na raiz; não há bibliotecas externas, banco de dados ou instalação necessária. Em alguns navegadores, o armazenamento via arquivo local pode ser bloqueado; a publicação HTTPS é preferível.
+## Executar
+Abra index.html em um navegador ou publique todos os nove arquivos desta pasta na raiz de um repositório. No Render, utilize Static Site com diretório de publicação `.`. Não há dependências de build, banco de dados ou servidor de aplicação.
 
-## Publicação no GitHub e Render
-1. Crie um repositório e envie os arquivos extraídos, sem uma pasta intermediária.
-2. No Render, crie um Static Site conectado ao repositório. Use a raiz do repositório como diretório publicado (`.`), sem comando de build (ou `echo Static site` se exigido pelo painel).
-3. Abra o endereço publicado e teste os slots e configurações. Os dados são locais ao navegador e à origem do site; use Exportar backup e Importar backup para mover dados entre dispositivos.
-
-## Conteúdo implementado
-- Menu responsivo, logotipo e cenário vetorial originais de protótipo.
-- Sete modalidades para preparar rascunhos de edição, seis slots locais, abertura e exclusão de registros.
-- Catálogo de 12 distritos e 10 arenas; espaço para 100 finais e 100 epílogos bloqueados.
-- Seis conquistas de interface; configurações funcionais de texto, animação e contraste; backup JSON validado.
+## Novidades
+- Criador de seis etapas: distrito, identidade e aparência, personalidade, família, companheiro, revisão.
+- 12 distritos e catálogo resumido de 120 personagens adultos (10 por distrito).
+- Companheiro escolhido, sorteado ou criado pelo jogador; vínculo inicial e preferência narrativa afetiva opcional, sem conteúdo romântico interativo nesta versão.
+- Retratos vetoriais configuráveis para personagens personalizados; iniciais para o catálogo.
+- Atributos narrativos abstratos sem efeitos competitivos nesta versão.
+- Seis slots, edição de fichas e salvamento automático local.
+- Backup JSON schema 2, importação de backups schema 1 da V0.1.0; chave local mantida `panem.v010` para compatibilidade. Antes de atualizar, exporte um backup. O armazenamento é específico do navegador e do endereço do site.
+- Enciclopédia com filtro por distrito e busca por nome. Sete conquistas iniciais.
 
 ## Limites
-Ainda não há criação de tributos, narrativa jogável, motor de arena, áudio, retratos definitivos, conteúdo dos finais ou modo Legado funcional. Não há login, sincronização, pagamentos ou recursos online. Os dados de planejamento aparecem como planejados, não como conteúdo já implementado. Fontes locais do sistema substituem as fontes propostas para evitar dependências externas.
+As sete modalidades são registros de configuração, não modos jogáveis completos. Os perfis do catálogo são resumidos; seus retratos definitivos e histórias extensas permanecem pendentes. Não há simulação de arena nem narrativa de Colheita nesta versão. A próxima atualização V0.3.0 será dedicada ao cotidiano nos distritos e à Colheita em formato narrativo não gráfico.
+
+## Testes
+JavaScript verificado com Node; fluxo de criação, seleção, sorteio, personalização, filtros, backup e reabertura verificados em Chromium com armazenamento simulado, em largura de 390 px. Persistência em um domínio real e funcionamento no Safari/iOS ainda requerem teste após publicação.
